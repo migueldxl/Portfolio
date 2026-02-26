@@ -1,0 +1,307 @@
+<!--
+Template de Portfolio Pessoal (Single-Page)
+- Inclui mockup/wireframe textual para Web e Mobile (veja abaixo)
+- Arquivo: index.html (HTML + CSS embutido)
+- Responsivo para 3 breakpoints: desktop, tablet, mobile
+
+MOCKUP / WIREFRAME (WEB)
+---------------------------------
+[Nav: Logo | Home | Sobre | Habilidades | Projetos | GitHub | Contato]
+
+[Projetos: grid de cards com imagem, descricao curta, link para demo/github]
+[GitHub: destaque com badge + link]
+[Contato: formulario (nome, email, mensagem) + contatos rapidos a direita]
+[Footer: rodape com contatos e redes]
+
+MOCKUP / WIREFRAME (MOBILE)
+---------------------------------
+[Hero (texto centralizado) + CTA]
+[Sobre: foto em cima, texto abaixo]
+[Habilidades: lista vertical ou carrossel simples]
+[Projetos: cards em coluna unica]
+[Contato: formulario simplificado]
+[Footer]
+
+-->
+
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio Profissional</title>
+  <meta name="description" content="Portfolio profissional Projetos, habilidades e contato">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <header>
+    <style>
+      /* Estilo base */
+      body {
+        font-family: Arial, sans-serif;
+        transition: background 0.3s, color 0.3s;
+        background: #ffffff;
+        color: black;
+      }
+
+      /* Estilo do botao */
+      .toggle-btn {
+        padding: 10px 20px;
+        margin: 20px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        background: rgb(0, 132, 255);
+        ;
+        color: white;
+        font-size: 16px;
+      }
+
+      /* Tema escuro */
+      body.dark-mode {
+        background: #121212;
+        color: #f5f5f5;
+      }
+
+      body.dark-mode {
+        background: #121212;
+        color: #f5f5f5;
+      }
+
+      body.dark-mode a {
+        color: rgb(0, 132, 255);
+        ;
+      }
+
+      body.dark-mode .toggle-btn {
+        background: rgb(0, 132, 255);
+        ;
+        color: black;
+      }
+    </style>
+    </head>
+
+    <body>
+      <button class="toggle-btn" id="toggleTheme">🌙</button>
+      <div class="container nav">
+        <div class="brand">
+          <div class="logo">MD</div>
+          <div>
+            <div style="font-weight:800">Miguel Dias</div>
+            <div class="muted" style="font-size:0.85rem">Designer • Desenvolvedor • Programador</div>
+          </div>
+        </div>
+        <nav>
+          <button class="menu-btn" aria-expanded="false">☰</button>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="https://github.com/migueldxl">GitHub</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero container">
+      <div class="hero-inner">
+        <div>
+          <h1 class="headline">Olá — eu sou <span style="color:var(--blue)">Miguel</span>, <br>crio soluções digitais
+            que funcionam.</h1>
+          <p class="sub">Sou programador com experiência em HTML, CSS e Figma. Trabalho com design e desenvolvimento
+            de
+            projetos digitais, focando em usabilidade e resultados.</p>
+          <div style="display:flex; gap:12px; align-items:center; margin-top:18px">
+            <a class="verprojetos" href="#projetos">Ver projetos</a>
+            <a href="#contato" style="font-weight:600">Vamos conversar →</a>
+          </div>
+          <div style="margin-top:22px; color:var(--blue)">Principais tecnologias: <span
+              class="stack"><span>HTML</span><span>CSS</span><span>Figma</span></div>
+        </div>
+        <aside class="photo">
+          <img src="eu.jpg" alt="Foto profissional" />
+        </aside>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="container">
+      <div class="about">
+        <div class="card">
+          <h2>Sobre mim</h2>
+          <p>Sou um estagiário focado em entregar soluções claras e eficientes. Tenho experiência em projetos de
+            tecnologia. Gosto de trabalhar em projetos e estou
+            sempre aprendendo novos métodos.</p>
+          <p class="muted">Experiência e atuação técnica em TI.</p>
+        </div>
+        <div class="card" style="text-align:center">
+          <h3>Resumo rápido</h3>
+          <p class="muted">Cargo atual: Estudante <br>Local: Belo Horizonte, Brasil<br>Disponibilidade: Estágio</p>
+          <div style="margin-top:12px"><a href="#contato">Contrate-me</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="container">
+      <h2>Habilidades</h2>
+      <p class="muted">Abaixo estão minhas principais hard e soft skills.</p>
+      <div style="height:18px"></div>
+      <div class="skills-grid">
+        <div class="skill">
+          <h3>Hard Skill — Front-end</h3>
+          <p>HTML, CSS, performance web.</p>
+        </div>
+        <div class="skill">
+          <h3>Hard Skill — Design</h3>
+          <p>Figma, prototipagem, design responsivo, heurísticas de usabilidade.</p>
+        </div>
+        <div class="skill">
+          <h3>Soft Skill — Comunicação</h3>
+          <p>Apresentações, documentação técnica, trabalho em equipe.</p>
+        </div>
+        <div class="skill">
+          <h3>Soft Skill — Gestão</h3>
+          <p>Metodologias ágeis, priorização, liderança de squads pequenos.</p>
+        </div>
+        <div class="skill">
+          <h3>Outras</h3>
+          <p>Git, testes e integração contínua.</p>
+        </div>
+        <div class="skill">
+          <h3>Idiomas</h3>
+          <p>Português (nativo), Inglês (intermediário).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="container">
+      <h2>Projetos</h2>
+      <p class="muted">Projetos executados por mim — clique para ver código ou demo.</p>
+      <div style="height:18px"></div>
+      <div class="projects-grid">
+        <!-- // EDITAR: duplicar cards conforme necessario -->
+        <article class="project">
+          <div class="thumb">
+            <div style="text-align:center">
+              <strong>PROJETO A</strong>
+              <div class="muted"></div>
+            </div>
+          </div>
+          <div class="meta">
+            <h3>SITE 1</h3>
+            <p class="muted"></p>
+            <div style="margin-top:12px; display:flex; gap:8px">
+              <a href="https://migueldxl.github.io/Site-E-commerce/?authuser=0" aria-label="Ver projeto">Ver projeto</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="thumb">
+            <div style="text-align:center">
+              <strong>PROJETO B</strong>
+              <div class="muted"></div>
+            </div>
+          </div>
+          <div class="meta">
+            <h3>SITE 2</h3>
+            <p class="muted"></p>
+            <div style="margin-top:12px; display:flex; gap:8px">
+              <a href="">Ver projeto</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="thumb">
+            <div style="text-align:center">
+              <strong>PROJETO C</strong>
+              <div class="muted"></div>
+            </div>
+          </div>
+          <div class="meta">
+            <h3>SITE 3</h3>
+            <p class="muted"></p>
+            <div style="margin-top:12px; display:flex; gap:8px">
+              <a href="">Ver projeto</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GITHUB -->
+    <section id="github" class="container">
+      <div class="card github-box">
+        <div class="left">
+          <div class="github-badge">GitHub</div>
+          <div>
+            <h3 style="margin:0">Meu GitHub</h3>
+            <p class="muted">Repositórios com projetos, scripts e demos.</p>
+          </div>
+        </div>
+        <div>
+          <a href="https://github.com/migueldxl" target="_blank" rel="noopener noreferrer">Visitar GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="container">
+      <h2>Contato</h2>
+      <p class="muted">Quer trabalhar comigo? Envie uma mensagem.</p>
+      <div style="height:18px"></div>
+      <div class="contact-grid">
+        <div class="card">
+          <form action="#"
+            onsubmit="event.preventDefault(); alert('Formulário demo — substitua pela sua integração.');">
+            <input type="text" name="nome" placeholder="Seu nome" required>
+            <input type="email" name="email" placeholder="Seu e-mail" required>
+            <textarea name="mensagem" rows="6" placeholder="Sua mensagem" required></textarea>
+            <button class="btn-send" type="submit">Enviar mensagem</button>
+          </form>
+        </div>
+        <div class="card">
+          <h3>Contatos rápidos</h3>
+          <p class="muted">Email: <a
+              href="mailto:seu.email@dominio.com">migueldiasxavierlopes@gmail.com</a><br>Tel/WhatsApp: +55 (31)
+            97171-5394</p>
+          <div style="margin-top:12px">
+            <p class="muted">Redes</p>
+            <div class="stack">
+              <a href="https://www.linkedin.com/in/miguel-dias-xavier-lopes-156604393?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:16px">
+      <div>
+        <div style="font-weight:700">Miguel Dias Xavier Lopes</div>
+        <div class="muted">migueldiasxavierlopes@gmail.com • +55 (31) 97171-5394</div>
+      </div>
+      <div class="muted">© <span id="year"></span> MD. Todos os direitos reservados.</div>
+    </div>
+  </footer>
+  <!-- cursor element -->
+  <div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+
+</html>

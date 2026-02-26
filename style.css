@@ -1,0 +1,478 @@
+/* Estilo base */
+body {
+    font-family: Arial, sans-serif;
+    transition: background 0.3s, color 0.3s;
+    background: #ffffff;
+    color: black;
+  
+  }
+  
+  * {
+    cursor: none;
+  }
+  
+  /* Estilo do botao */
+  .toggle-btn {
+    padding: 10px 20px;
+    margin: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: rgb(0, 132, 255);
+    ;
+    color: white;
+    font-size: 16px;
+  }
+  
+  /* Tema escuro */
+  body.dark-mode {
+    background: #121212;
+    color: #f5f5f5;
+  }
+  
+  body.dark-mode {
+    background: #121212;
+    color: #f5f5f5;
+  }
+  
+  body.dark-mode a {
+    color: rgb(0, 132, 255);
+    ;
+  }
+  
+  body.dark-mode .toggle-btn {
+    background: rgb(0, 132, 255);
+    ;
+    color: black;
+  }
+  
+  :root {
+    --bg: #000000;
+    --text: #f5f5f7;
+    --muted: #bdbbdc;
+    --purple: #6a00ff;
+    --blue: rgb(0, 132, 255);
+    /* roxo-acento */
+    --glass: rgba(255, 255, 255, 0.03);
+    --radius: 16px;
+    --max-width: 1200px;
+  }
+  
+  * {
+    box-sizing: border-box
+  }
+  
+  html,
+  body {
+    height: 100%
+  }
+  
+  body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: rgb(0, 132, 255);
+    color: rgb(0, 132, 255);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.45;
+    scroll-behavior: smooth;
+  }
+  
+  a {
+    color: rgb(0, 132, 255);
+    text-decoration: none
+  }
+  
+  .container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 20px
+  }
+  
+  /* NAV */
+  header {
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(6px);
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.35));
+    z-index: 60
+  }
+  
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 0
+  }
+  
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px
+  }
+  
+  .logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgb(0, 132, 255));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800
+  }
+  
+  nav ul {
+    display: flex;
+    gap: 18px;
+    list-style: none;
+    margin: 0;
+    padding: 0
+  }
+  
+  nav li {
+    font-weight: 600;
+    font-size: 0.95rem
+  }
+  
+  /* Mobile menu */
+  .menu-btn {
+    display: none;
+    background: none;
+    border: 0;
+    color: rgb(0, 132, 255);
+    font-size: 1.2rem
+  }
+  
+  .cta {
+    background: linear-gradient(90deg, rgb(0, 132, 255));
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-weight: 700
+  }
+  
+  /* HERO */
+  .hero {
+    min-height: 72vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 0
+  }
+  
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 40px;
+    align-items: center
+  }
+  
+  .headline {
+    font-size: clamp(28px, 5vw, 44px);
+    margin: 0 0 12px
+  }
+  
+  .sub {
+    color: rgb(0, 132, 255);
+    font-size: 1.05rem;
+    margin-bottom: 18px
+  }
+  
+  .photo {
+    width: 100%;
+    max-width: 380px;
+    margin-left: auto
+  }
+  
+  .photo img {
+    width: 100%;
+    border-radius: 18px;
+    border: 4px solid rgba(255, 255, 255, 0.03)
+  }
+  
+  /* SECTIONS */
+  section {
+    padding: 64px 0;
+  }
+  
+  h2 {
+    font-size: 1.4rem;
+    margin: 0 0 18px
+  }
+  
+  .card {
+    background: var(--glass);
+    padding: 18px;
+    border-radius: 14px
+  }
+  
+  /* SOBRE */
+  .about {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 28px;
+    align-items: center
+  }
+  
+  .about p {
+    color: rgb(0, 132, 255);
+  }
+  
+  /* HABILIDADES */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px
+  }
+  
+  .skill {
+    padding: 14px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.02);
+  }
+  
+  .skill h3 {
+    margin: 0 0 8px;
+    font-size: 1rem
+  }
+  
+  .skill p {
+    margin: 0;
+    color: rgb(0, 132, 255);
+    font-size: 0.95rem
+  }
+  
+  /* PROJETOS */
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px
+  }
+  
+  .project {
+    border-radius: 12px;
+    overflow: hidden;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6)
+  }
+  
+  .project .thumb {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, rgba(0, 68, 255, 0.12), rgba(0, 0, 0, 0.2))
+  }
+  
+  .project .meta {
+    padding: 14px
+  }
+  
+  /* GITHUB */
+  .github-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px
+  }
+  
+  .github-box .left {
+    display: flex;
+    gap: 14px;
+    align-items: center
+  }
+  
+  .github-badge {
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.03);
+    font-weight: 700
+  }
+  
+  /* CONTATO */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 24px
+  }
+  
+  form input,
+  form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    background: transparent;
+    color: rgb(0, 132, 255);
+    margin-bottom: 12px
+  }
+  
+  .btn-send {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 10px;
+    background: var(--bg);
+    color: #fff;
+    font-weight: 700;
+    border: 0
+  }
+  
+  /* RODAPE */
+  footer {
+    padding: 28px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+    color: rgb(0, 132, 255);
+  }
+  
+  /* RESPONSIVIDADE: Tablet */
+  @media (max-width:980px) {
+    .hero-inner {
+      grid-template-columns: 1fr 320px
+    }
+  
+    .about {
+      grid-template-columns: 1fr
+    }
+  
+    .photo {
+      order: 2
+    }
+  
+    .skills-grid {
+      grid-template-columns: repeat(2, 1fr)
+    }
+  
+    .projects-grid {
+      grid-template-columns: repeat(2, 1fr)
+    }
+  
+    nav ul {
+      display: none
+    }
+  
+    .menu-btn {
+      display: inline-block
+    }
+  }
+  
+  /* RESPONSIVIDADE: Mobile */
+  @media (max-width:640px) {
+    .hero {
+      padding: 36px 0
+    }
+  
+    .hero-inner {
+      grid-template-columns: 1fr
+    }
+  
+    .photo {
+      max-width: 260px
+    }
+  
+    .headline {
+      font-size: 28px
+    }
+  
+    .skills-grid {
+      grid-template-columns: 1fr
+    }
+  
+    .projects-grid {
+      grid-template-columns: 1fr
+    }
+  
+    .contact-grid {
+      grid-template-columns: 1fr
+    }
+  }
+  
+  /* small utility */
+  .muted {
+    color: rgb(0, 132, 255);
+  }
+  
+  .stack {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap
+  }
+  
+  .verprojetos {
+    color: rgb(0, 132, 255);
+  }
+  
+  /* removes default cursor so só vemos o custom */
+  html,
+  body {
+    height: 100%;
+  }
+  
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    cursor: none;
+    /* esconde cursor padrão em desktops */
+  }
+  
+  /* cursor custom */
+  .custom-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: #0044ff;
+    pointer-events: none;
+    /* não bloqueia cliques */
+    transform: translate(-50%, -50%) scale(1);
+    transition: transform 160ms cubic-bezier(.2, .9, .2, 1), opacity 120ms;
+    z-index: 9999;
+    mix-blend-mode: normal;
+    will-change: transform, opacity;
+    opacity: 1;
+  }
+  
+  /* estado quando sobre elementos interativos */
+  .custom-cursor.cursor--hover {
+    transform: translate(-50%, -50%) scale(1.9);
+  }
+  
+  /* efeito ao clicar (apenas visual) */
+  .custom-cursor.cursor--active {
+    transform: translate(-50%, -50%) scale(0.9);
+    opacity: 0.85;
+  }
+  
+  /* esconder em dispositivos de toque (onde cursor custom geralmente não faz sentido) */
+  @media (pointer: coarse),
+  (hover: none) {
+    body {
+      cursor: auto;
+    }
+  
+    /* permite cursor padrão em touch */
+    .custom-cursor {
+      display: none;
+    }
+  }
+  
+  /* conteúdo de exemplo para testar */
+  main {
+    padding: 48px;
+    line-height: 1.6;
+  }
+  
+  a,
+  button {
+    display: inline-block;
+    margin: 8px 0;
+  }
+  
+  .btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: #111;
+    color: #fff;
+    text-decoration: none;
+  }
